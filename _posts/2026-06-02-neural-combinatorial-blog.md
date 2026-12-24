@@ -204,4 +204,4 @@ If the answer to (1) and (2) is no, and (3) has not been considered, the bar for
 
 ## Contact
 
-If you have any questions, feel free to reach out to <a href="mailto:pritish@cse.iitb.ac.in">Pritish</a>.
+If you have any questions, feel free to reach out to <a href="/">Pritish</a>.

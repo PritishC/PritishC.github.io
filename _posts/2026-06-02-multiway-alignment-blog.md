@@ -99,4 +99,4 @@ One limitation of our method is that the correction relies on a meaningful multi
 
 ## Contact
 
-If you have any questions, feel free to reach out to <a href="mailto:akshit.achara@kcl.co.uk">Akshit</a>, <a href="mailto:pritish@cse.iitb.ac.in">Pritish</a>, or any of the authors.
+If you have any questions, feel free to reach out to <a href="mailto:akshit.achara@kcl.co.uk">Akshit</a>, <a href="/">Pritish</a>, or any of the authors.
