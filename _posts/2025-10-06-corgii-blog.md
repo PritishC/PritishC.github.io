@@ -178,4 +178,4 @@ Note that for simplicity, we overload the method signature of the Impact network
 * Integration into retrieval-augmented generation pipelines
 
 ## **Contact**
-If you have any questions or suggestions, please reach out to <a href="mailto: pritish@cse.iitb.ac.in"> Pritish</a> or <a href="mailto: indraroy15@cse.iitb.ac.in"> Indradyumna</a>.
+If you have any questions or suggestions, please reach out to <a href="/"> Pritish</a> or <a href="mailto: indraroy15@cse.iitb.ac.in"> Indradyumna</a>.
