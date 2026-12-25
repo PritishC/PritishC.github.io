@@ -3,7 +3,6 @@ layout: post
 title: "CoRGII: Contextual Tokenization for Graph Inverted Indices"
 date: 2025-10-06
 permalink: /posts/2025/10/corgii-blog/
-use_mathjax: true
 tags:
   - neurips
   - inverted index

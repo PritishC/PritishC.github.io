@@ -3,7 +3,12 @@
   <script type="text/javascript">
     window.MathJax = {
       tex: {
-        tags: 'ams'
+        tags: 'ams',
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        macros: {
+          llbracket: '\\mathopen{[\\![}',
+          rrbracket: '\\mathclose{]\\!]}'
+        }
       }
     };
   </script>

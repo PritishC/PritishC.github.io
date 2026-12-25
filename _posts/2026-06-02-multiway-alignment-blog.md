@@ -3,7 +3,6 @@ layout: post
 title: "Multi-way Representation Alignment with Geometry-Corrected Procrustes"
 date: 2026-06-02
 permalink: /posts/2026/06/multiway-alignment-blog/
-use_mathjax: true
 tags:
   - icml
   - representation alignment
