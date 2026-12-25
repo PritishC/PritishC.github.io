@@ -292,6 +292,11 @@ a:focus-visible, button:focus-visible {
     margin: 0 2rem 0.9rem 0;
   }
 
+  // Keep long title/author blocks from wrapping under the diagram.
+  .paper-body .title, .paper-body .author, .paper-body .periodical {
+    margin-left: 212px; // diagram width + gap
+  }
+
   .paper-body .summary {
     clear: left;
     margin: 0;
@@ -405,6 +410,12 @@ a:focus-visible, button:focus-visible {
 
   .paper {
     display: block;
+  }
+
+  .post:not(.home) .paper-body {
+    .title, .author, .periodical {
+      margin-left: 0;
+    }
   }
 
   .paper-figure, .post:not(.home) .paper-figure {
