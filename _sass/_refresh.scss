@@ -204,6 +204,7 @@ a:focus-visible, button:focus-visible {
 
 .publications ol.bibliography li .paper-body {
   min-width: 0;
+  scroll-margin-top: 6rem; // keep linked papers clear of the fixed navbar
 
   .title {
     font-size: 1.2rem;
