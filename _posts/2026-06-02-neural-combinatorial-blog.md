@@ -3,7 +3,6 @@ layout: post
 title: "Position: Neural Approximation Is Rarely Justified for Hard Combinatorial Problems"
 date: 2026-06-02
 permalink: /posts/2026/06/neural-combinatorial-blog/
-use_mathjax: true
 tags:
   - icml
   - combinatorial optimization
