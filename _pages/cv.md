@@ -7,4 +7,9 @@ nav_order: 4
 #cv_pdf: example_pdf.pdf
 ---
 
-<embed src="{{ 'assets/pdf/cv.pdf' | relative_url }}" type="application/pdf" width="764px" height="764px" />
+<p class="cv-links">
+  <a href="{{ 'assets/pdf/cv.pdf' | relative_url }}">Open CV (PDF)</a>
+  <a href="{{ 'assets/pdf/cv.pdf' | relative_url }}" download="Pritish_Chakraborty_CV.pdf">Download</a>
+</p>
+
+<embed class="cv-embed" src="{{ 'assets/pdf/cv.pdf' | relative_url }}#view=FitH" type="application/pdf" />
