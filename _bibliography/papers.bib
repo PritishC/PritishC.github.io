@@ -1,4 +1,5 @@
 @inproceedings{across,
+  note={In collaboration with the retrieval team at Microsoft Research India.},
   overview={Neural subgraph retrievers lose accuracy when the query distribution shifts, and relabeling for every new distribution means solving many NP-hard matching instances. ACROSS works within a fixed solver budget: for each out-of-distribution query, it picks a small set of corpus graphs to label. Under extreme class imbalance, we prove that it is optimal to spend the whole budget on finding positives. To find them, we build one index from linearized embeddings, random projections and adversarially perturbed training, and reuse it across query distributions.},
   selected={true},
   bibtex_show={true},
@@ -37,6 +38,7 @@
   note={Also: ICLR 2026 Workshop on Representational Alignment}
 },
 @inproceedings{disco,
+  note={Best Poster Award, IndoML 2026 Graduate Forum. Presented at Snowflake, December 2025.},
   overview={Top-K retrieval scores each document independently, so it can return several documents that cover the same part of a query and miss the rest. DISCo instead retrieves a set of documents whose token vectors jointly cover those of the query. This coverage objective is monotone and submodular, so greedy selection comes with an approximation guarantee. To avoid scanning the corpus at every greedy step, DISCo moves the dependence on already selected documents into the query vectors and handles the remaining hinge with random hyperplanes. Each step then becomes an approximate nearest-neighbor search over a prebuilt index.},
   selected={true},
   bibtex_show={true},
